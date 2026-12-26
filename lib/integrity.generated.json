@@ -19,7 +19,8 @@
     "sha256": "b91be182c8350931f6d29d37230f27580de42933ba8fdfc96864d82c14de284a",
     "firstSeen": "2026-10-29",
     "lastVerified": "2026-12-26",
-    "status": "verified"
+    "status": "unreachable",
+    "note": "HTTP 503"
   },
   "element-property-exporter@1.1.0": {
     "url": "https://github.com/ENZYME-APD/tapir-archicad-automation/releases/download/1.5.7/TapirAddOn_AC27_Win.apx",
